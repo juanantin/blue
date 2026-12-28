@@ -21,11 +21,11 @@
   "holders": null,
   "marketCap": 8096,
   "liquidity": 2248.7,
-  "volume24h": 910.68,
-  "updatedAt": "2026-12-28T03:00:24.171Z",
+  "volume24h": 192.72,
+  "updatedAt": "2026-12-28T11:13:25.418Z",
   "meta": {
     "synced": false,
-    "blocksBehind": 23842837,
-    "kexPriceUsd": 0.001064
+    "blocksBehind": 23990743,
+    "kexPriceUsd": 0.001044
   }
 }
