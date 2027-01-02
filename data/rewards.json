@@ -19,13 +19,13 @@
   "totalFeesCollected": null,
   "totalFeesTokens": null,
   "holders": null,
-  "marketCap": 12199,
-  "liquidity": 2731.54,
-  "volume24h": 148.88,
-  "updatedAt": "2027-01-02T01:38:25.568Z",
+  "marketCap": 12680,
+  "liquidity": 2889.6,
+  "volume24h": 173.97,
+  "updatedAt": "2027-01-02T08:30:53.868Z",
   "meta": {
     "synced": false,
-    "blocksBehind": 25978293,
-    "kexPriceUsd": 0.001046
+    "blocksBehind": 26101987,
+    "kexPriceUsd": 0.00113
   }
 }
